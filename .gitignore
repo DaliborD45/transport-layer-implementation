@@ -1,0 +1,6 @@
+bin
+obj
+build-tmp
+tests
+ipk25chat-client
+.DS_Store
